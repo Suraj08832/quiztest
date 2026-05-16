@@ -1,0 +1,44 @@
+# ╔══════════════════════════════════════════════════════════════╗
+# ║         QUIZBOT — Python Dependencies                        ║
+# ╚══════════════════════════════════════════════════════════════╝
+# Install: pip install -r requirements.txt
+#
+# Tested on Python 3.12.
+
+# ── Telegram clients ─────────────────────────────────────────
+pyrogram==2.0.106          # main.py — quiz creation & management bot
+TgCrypto==1.2.5            # required by pyrogram (fast crypto)
+python-telegram-bot==20.7  # bot.py  — quiz scheduler / poll runner
+
+# ── Database ─────────────────────────────────────────────────
+pymongo==4.6.1             # sync MongoDB driver (ships its own bson)
+motor==3.3.2               # async MongoDB driver
+PyMySQL==1.1.0             # MySQL connector (web panel sync)
+
+# ── Async & HTTP ─────────────────────────────────────────────
+aiohttp==3.9.3
+aiofiles==23.2.1
+requests==2.31.0
+
+# ── HTML / text parsing ──────────────────────────────────────
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# ── Image processing ─────────────────────────────────────────
+Pillow==10.2.0
+
+# ── Math / LaTeX ─────────────────────────────────────────────
+sympy==1.12
+
+# ── Crypto ───────────────────────────────────────────────────
+pycryptodome==3.20.0       # AES quiz file encryption
+
+# ── Text utilities ───────────────────────────────────────────
+Unidecode==1.3.8
+python-dotenv==1.0.1
+
+# ── PDF generation (Mock-test export) ────────────────────────
+fpdf2==2.8.7               # NOTE: do NOT install legacy `fpdf` alongside fpdf2
+
+# ── Web scraping (Playwright — PDF / quiz extraction) ────────
+playwright==1.42.0
